@@ -12,7 +12,7 @@ def pct(x: float) -> str:
 def render_daily(date: str, decision, picks: list[dict], rejected: list[dict], reports: dict, shortlist: dict,
                  cfg: dict, dry_run: bool) -> str:
     lev = cfg["risk"]["leverage"]
-    lines = [f"# Daily picks for {date}", ""]
+    lines = [f"# Picks for the week of {date}", ""]
     if dry_run:
         lines += ["> **DRY RUN.** No AI research was performed; scores are rule-based placeholders.", ""]
     lines += [f"> {DISCLAIMER}", "", f"**Market regime (CEO):** {decision.market_regime}", "",

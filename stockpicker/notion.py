@@ -1,4 +1,4 @@
-"""Pushes reports into the Notion "Daily Picks" database via the public API (needs NOTION_TOKEN and NOTION_DATA_SOURCE_ID)."""
+"""Pushes reports into the Notion picks database via the public API (needs NOTION_TOKEN and NOTION_DATA_SOURCE_ID)."""
 from __future__ import annotations
 
 import logging
@@ -29,7 +29,7 @@ def publish(title: str, date: str, kind: str, tickers: list[str], markdown: str,
         "properties": {
             "Name": {"title": [{"text": {"content": title}}]},
             "Date": {"date": {"start": date}},
-            "Type": {"select": {"name": kind}},
+            "Type": {"select": {"name": kind}},  # Notion adds a new select option automatically
             "Tickers": {"multi_select": [{"name": t} for t in tickers]},
             "Dry run": {"checkbox": dry_run},
         },

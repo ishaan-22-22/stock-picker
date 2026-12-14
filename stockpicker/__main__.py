@@ -48,7 +48,7 @@ def daily(args, cfg) -> int:
                                "excluded": sl["excluded"]}, indent=1, default=str))
     if not args.offline:
         ledger.append(str(today), picks, reports, blend, dry)
-    url = notion.publish(f"Picks {today}{' (dry run)' if dry else ''}", str(today), "Daily picks",
+    url = notion.publish(f"Weekly picks {today}{' (dry run)' if dry else ''}", str(today), "Weekly picks",
                          [p["candidate"]["ticker"] for p in picks], md, dry) if cfg["delivery"]["notion_enabled"] else None
     print(md)
     log.info("report written to %s%s", out, f"; Notion page {url}" if url else "")

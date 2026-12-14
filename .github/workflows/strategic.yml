@@ -1,8 +1,8 @@
-name: Weekly strategic review
+name: Monthly strategic review
 
 on:
   schedule:
-    - cron: "0 9 * * 6"   # Saturdays 09:00 UTC
+    - cron: "0 9 1 * *"   # 1st of each month, 09:00 UTC
   workflow_dispatch:
 
 permissions:
@@ -23,13 +23,24 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Check secrets
+        id: keys
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "ANTHROPIC_API_KEY is not set; skipping." >> "$GITHUB_STEP_SUMMARY"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
       - name: Run the Strategic agent
+        if: steps.keys.outputs.skip != 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_DATA_SOURCE_ID: ${{ secrets.NOTION_DATA_SOURCE_ID }}
         run: python -m stockpicker strategic | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Save review
+        if: steps.keys.outputs.skip != 'true'
         run: |
           git config user.name "stockpicker-bot"
           git config user.email "stockpicker-bot@users.noreply.github.com"
