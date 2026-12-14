@@ -1,0 +1,1787 @@
+{
+ "decision": {
+  "as_of": "2026-12-14",
+  "market_regime": "Risk-off rotation out of AI megacap tech; Fed hiking, CPI 3.7%; leadership in healthcare, payments, quality names near highs; energy breaking down.",
+  "ranked": [
+   {
+    "ticker": "DIS",
+    "conviction": 8,
+    "expected_return_30d": 0.06,
+    "thesis": "Only name with all three lenses positive plus low ATR 1.9%; new highs, PEG 0.61, earnings doubling, Morgan Stanley sees more upside.",
+    "why_over_next_best": "Beats REGN on cross-lens agreement and lower volatility; REGN near target with fundamentals neutral.",
+    "catalyst": "Breakout continuation; cost discipline headlines",
+    "invalidation": "Close back below breakout zone on rising volume"
+   },
+   {
+    "ticker": "V",
+    "conviction": 7,
+    "expected_return_30d": 0.05,
+    "thesis": "Quality compounder in shallow low-volume pullback near highs; 16% dividend hike, $20.5B buyback; cap-rate headlines hit issuers, not networks.",
+    "why_over_next_best": "All three lenses positive with ATR 1.9%, versus REGN's single-lens strength and extended chart.",
+    "catalyst": "Dividend/buyback support; no binary in window",
+    "invalidation": "Break below 50-day SMA or network-specific regulatory headline"
+   },
+   {
+    "ticker": "LLY",
+    "conviction": 7,
+    "expected_return_30d": 0.07,
+    "thesis": "Foundayo approval widens oral GLP-1 lead; 39% revenue growth, dividend +15%, buyback; pullback offers entry before JPM conference guidance.",
+    "why_over_next_best": "Strong news plus fundamentals catalyst beats REGN, which is already at its target with Eylea risk.",
+    "catalyst": "JPM healthcare conference guidance mid-January",
+    "invalidation": "Decisive close below 50-day SMA ~1337 or GLP-1 pricing policy"
+   },
+   {
+    "ticker": "REL.L",
+    "conviction": 6,
+    "expected_return_30d": 0.05,
+    "thesis": "Cleanest accelerating uptrend in pack, RSI 65, ATR 2.1%; Elsevier growth accelerating; diversifies away from US megacaps.",
+    "why_over_next_best": "Higher technical confidence and lower ATR than RR.L, whose medium-term trend is flat.",
+    "catalyst": "none",
+    "invalidation": "Renewed AI-disruption selloff in info services; loss of 50-day SMA"
+   },
+   {
+    "ticker": "META",
+    "conviction": 6,
+    "expected_return_30d": 0.08,
+    "thesis": "18.8x forward with 26% growth and ~23% target gap; outperformed in down week; earnings Jan 27 fall outside window.",
+    "why_over_next_best": "Valuation upside far larger than REGN's; ranked fifth only because ATR 3.9% raises stop-out risk.",
+    "catalyst": "Muse traction; 2027 top-pick lists",
+    "invalidation": "AI-capex selloff resumes; break below 50-day SMA"
+   },
+   {
+    "ticker": "REGN",
+    "conviction": 5,
+    "expected_return_30d": 0.05,
+    "thesis": "Strongest 6-month trend, 2.7% off highs; positive CHMP opinion; net cash, 14x forward.",
+    "why_over_next_best": "Better trend and confidence than RR.L, though stretched 15.6% above 50-day.",
+    "catalyst": "JPM conference January guidance",
+    "invalidation": "Eylea erosion headlines; pullback toward 50-day"
+   },
+   {
+    "ticker": "RR.L",
+    "conviction": 5,
+    "expected_return_30d": 0.06,
+    "thesis": "Submarine reactor contract, Deutsche Bank top pick, 21% revenue growth, ~25% target gap; strong MACD bounce.",
+    "why_over_next_best": "Fundamentals and news stronger than MA's, but ATR 3.1% and flat trend.",
+    "catalyst": "UK submarine contract; 2027 broker buy lists",
+    "invalidation": "Bounce fails at prior highs; defence de-rating on peace news"
+   },
+   {
+    "ticker": "MA",
+    "conviction": 4,
+    "expected_return_30d": 0.045,
+    "thesis": "Payments trend near highs, CEO sees 2027 acceleration, low ATR; weaker short-term momentum than V.",
+    "why_over_next_best": "Lower volatility and steadier trend than ABNB.",
+    "catalyst": "none",
+    "invalidation": "Pullback deepens below 50-day SMA ~637"
+   },
+   {
+    "ticker": "ABNB",
+    "conviction": 4,
+    "expected_return_30d": 0.05,
+    "thesis": "Uptrend with positive MACD, clean balance sheet, on broker 2027 watchlists.",
+    "why_over_next_best": "Healthier trend and less extended than CSCO.",
+    "catalyst": "2027 internet pick lists",
+    "invalidation": "Consumer/travel slowdown data; break of uptrend"
+   },
+   {
+    "ticker": "CSCO",
+    "conviction": 3,
+    "expected_return_30d": 0.04,
+    "thesis": "Volume-confirmed breakout, 24% revenue growth, AI-security rotation benefits networking.",
+    "why_over_next_best": "Better blend and momentum than AMGN or PG, despite extension.",
+    "catalyst": "AI security/networking rotation",
+    "invalidation": "Breakout gap fill; renewed AI-infrastructure selloff"
+   }
+  ],
+  "notes": "No earnings in window (ends ~Jan 13); fundamentals analyst's META 'inside window' claim incorrect. Comm Services capped at two (DIS, META). META highest blend but highest stop-out risk at 5x."
+ },
+ "picks": [
+  {
+   "candidate": {
+    "ticker": "DIS",
+    "conviction": 8,
+    "expected_return_30d": 0.06,
+    "thesis": "Only name with all three lenses positive plus low ATR 1.9%; new highs, PEG 0.61, earnings doubling, Morgan Stanley sees more upside.",
+    "why_over_next_best": "Beats REGN on cross-lens agreement and lower volatility; REGN near target with fundamentals neutral.",
+    "catalyst": "Breakout continuation; cost discipline headlines",
+    "invalidation": "Close back below breakout zone on rising volume"
+   },
+   "risk": {
+    "ticker": "DIS",
+    "entry": 132.57,
+    "stop": 127.534,
+    "stop_pct": 0.038,
+    "target": 140.5242,
+    "target_pct": 0.06,
+    "reward_risk": 1.58,
+    "margin_loss_at_stop": 0.1899,
+    "margin_pct_of_account": 0.1053,
+    "notional_pct_of_account": 0.5265,
+    "account_loss_at_stop": 0.02,
+    "approved": true,
+    "reasons": []
+   },
+   "name": "Walt Disney Company (The)",
+   "sector": "Communication Services",
+   "currency": "USD"
+  }
+ ],
+ "rejected": [
+  {
+   "candidate": {
+    "ticker": "V",
+    "conviction": 7,
+    "expected_return_30d": 0.05,
+    "thesis": "Quality compounder in shallow low-volume pullback near highs; 16% dividend hike, $20.5B buyback; cap-rate headlines hit issuers, not networks.",
+    "why_over_next_best": "All three lenses positive with ATR 1.9%, versus REGN's single-lens strength and extended chart.",
+    "catalyst": "Dividend/buyback support; no binary in window",
+    "invalidation": "Break below 50-day SMA or network-specific regulatory headline"
+   },
+   "risk": {
+    "ticker": "V",
+    "entry": 429.89,
+    "stop": 413.8328,
+    "stop_pct": 0.0374,
+    "target": 451.3845,
+    "target_pct": 0.05,
+    "reward_risk": 1.34,
+    "margin_loss_at_stop": 0.1868,
+    "margin_pct_of_account": 0.1071,
+    "notional_pct_of_account": 0.5354,
+    "account_loss_at_stop": 0.02,
+    "approved": false,
+    "reasons": [
+     "reward/risk 1.34 is below the 1.5 minimum"
+    ]
+   },
+   "name": "Visa Inc.",
+   "sector": "Financial Services",
+   "currency": "USD"
+  },
+  {
+   "candidate": {
+    "ticker": "LLY",
+    "conviction": 7,
+    "expected_return_30d": 0.07,
+    "thesis": "Foundayo approval widens oral GLP-1 lead; 39% revenue growth, dividend +15%, buyback; pullback offers entry before JPM conference guidance.",
+    "why_over_next_best": "Strong news plus fundamentals catalyst beats REGN, which is already at its target with Eylea risk.",
+    "catalyst": "JPM healthcare conference guidance mid-January",
+    "invalidation": "Decisive close below 50-day SMA ~1337 or GLP-1 pricing policy"
+   },
+   "risk": {
+    "ticker": "LLY",
+    "entry": 1373.03,
+    "stop": 1297.6052,
+    "stop_pct": 0.0549,
+    "target": 1469.1421,
+    "target_pct": 0.07,
+    "reward_risk": 1.27,
+    "margin_loss_at_stop": 0.2747,
+    "margin_pct_of_account": 0.0728,
+    "notional_pct_of_account": 0.3641,
+    "account_loss_at_stop": 0.02,
+    "approved": false,
+    "reasons": [
+     "reward/risk 1.27 is below the 1.5 minimum"
+    ]
+   },
+   "name": "Eli Lilly and Company",
+   "sector": "Healthcare",
+   "currency": "USD"
+  },
+  {
+   "candidate": {
+    "ticker": "REL.L",
+    "conviction": 6,
+    "expected_return_30d": 0.05,
+    "thesis": "Cleanest accelerating uptrend in pack, RSI 65, ATR 2.1%; Elsevier growth accelerating; diversifies away from US megacaps.",
+    "why_over_next_best": "Higher technical confidence and lower ATR than RR.L, whose medium-term trend is flat.",
+    "catalyst": "none",
+    "invalidation": "Renewed AI-disruption selloff in info services; loss of 50-day SMA"
+   },
+   "risk": {
+    "ticker": "REL.L",
+    "entry": 3266.0,
+    "stop": 3126.2068,
+    "stop_pct": 0.0428,
+    "target": 3429.3,
+    "target_pct": 0.05,
+    "reward_risk": 1.17,
+    "margin_loss_at_stop": 0.214,
+    "margin_pct_of_account": 0.0935,
+    "notional_pct_of_account": 0.4673,
+    "account_loss_at_stop": 0.02,
+    "approved": false,
+    "reasons": [
+     "reward/risk 1.17 is below the 1.5 minimum"
+    ]
+   },
+   "name": "RELX PLC ORD 14 51/116P",
+   "sector": "Industrials",
+   "currency": "GBp"
+  },
+  {
+   "candidate": {
+    "ticker": "META",
+    "conviction": 6,
+    "expected_return_30d": 0.08,
+    "thesis": "18.8x forward with 26% growth and ~23% target gap; outperformed in down week; earnings Jan 27 fall outside window.",
+    "why_over_next_best": "Valuation upside far larger than REGN's; ranked fifth only because ATR 3.9% raises stop-out risk.",
+    "catalyst": "Muse traction; 2027 top-pick lists",
+    "invalidation": "AI-capex selloff resumes; break below 50-day SMA"
+   },
+   "risk": {
+    "ticker": "META",
+    "entry": 669.44,
+    "stop": 617.5218,
+    "stop_pct": 0.0776,
+    "target": 722.9952,
+    "target_pct": 0.08,
+    "reward_risk": 1.03,
+    "margin_loss_at_stop": 0.3878,
+    "margin_pct_of_account": 0.0516,
+    "notional_pct_of_account": 0.2579,
+    "account_loss_at_stop": 0.02,
+    "approved": false,
+    "reasons": [
+     "reward/risk 1.03 is below the 1.5 minimum"
+    ]
+   },
+   "name": "Meta Platforms, Inc.",
+   "sector": "Communication Services",
+   "currency": "USD"
+  },
+  {
+   "candidate": {
+    "ticker": "REGN",
+    "conviction": 5,
+    "expected_return_30d": 0.05,
+    "thesis": "Strongest 6-month trend, 2.7% off highs; positive CHMP opinion; net cash, 14x forward.",
+    "why_over_next_best": "Better trend and confidence than RR.L, though stretched 15.6% above 50-day.",
+    "catalyst": "JPM conference January guidance",
+    "invalidation": "Eylea erosion headlines; pullback toward 50-day"
+   },
+   "risk": {
+    "ticker": "REGN",
+    "entry": 1039.5699,
+    "stop": 985.2233,
+    "stop_pct": 0.0523,
+    "target": 1091.5484,
+    "target_pct": 0.05,
+    "reward_risk": 0.96,
+    "margin_loss_at_stop": 0.2614,
+    "margin_pct_of_account": 0.0765,
+    "notional_pct_of_account": 0.3826,
+    "account_loss_at_stop": 0.02,
+    "approved": false,
+    "reasons": [
+     "reward/risk 0.96 is below the 1.5 minimum"
+    ]
+   },
+   "name": "Regeneron Pharmaceuticals, Inc.",
+   "sector": "Healthcare",
+   "currency": "USD"
+  },
+  {
+   "candidate": {
+    "ticker": "RR.L",
+    "conviction": 5,
+    "expected_return_30d": 0.06,
+    "thesis": "Submarine reactor contract, Deutsche Bank top pick, 21% revenue growth, ~25% target gap; strong MACD bounce.",
+    "why_over_next_best": "Fundamentals and news stronger than MA's, but ATR 3.1% and flat trend.",
+    "catalyst": "UK submarine contract; 2027 broker buy lists",
+    "invalidation": "Bounce fails at prior highs; defence de-rating on peace news"
+   },
+   "risk": {
+    "ticker": "RR.L",
+    "entry": 1414.2,
+    "stop": 1326.27,
+    "stop_pct": 0.0622,
+    "target": 1499.052,
+    "target_pct": 0.06,
+    "reward_risk": 0.96,
+    "margin_loss_at_stop": 0.3109,
+    "margin_pct_of_account": 0.0643,
+    "notional_pct_of_account": 0.3217,
+    "account_loss_at_stop": 0.02,
+    "approved": false,
+    "reasons": [
+     "reward/risk 0.96 is below the 1.5 minimum"
+    ]
+   },
+   "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
+   "sector": "Industrials",
+   "currency": "GBp"
+  },
+  {
+   "candidate": {
+    "ticker": "MA",
+    "conviction": 4,
+    "expected_return_30d": 0.045,
+    "thesis": "Payments trend near highs, CEO sees 2027 acceleration, low ATR; weaker short-term momentum than V.",
+    "why_over_next_best": "Lower volatility and steadier trend than ABNB.",
+    "catalyst": "none",
+    "invalidation": "Pullback deepens below 50-day SMA ~637"
+   },
+   "risk": {
+    "ticker": "MA",
+    "entry": 658.08,
+    "stop": 632.9662,
+    "stop_pct": 0.0382,
+    "target": 687.6936,
+    "target_pct": 0.045,
+    "reward_risk": 1.18,
+    "margin_loss_at_stop": 0.1908,
+    "margin_pct_of_account": 0.1048,
+    "notional_pct_of_account": 0.5241,
+    "account_loss_at_stop": 0.02,
+    "approved": false,
+    "reasons": [
+     "reward/risk 1.18 is below the 1.5 minimum"
+    ]
+   },
+   "name": "Mastercard Incorporated",
+   "sector": "Financial Services",
+   "currency": "USD"
+  },
+  {
+   "candidate": {
+    "ticker": "ABNB",
+    "conviction": 4,
+    "expected_return_30d": 0.05,
+    "thesis": "Uptrend with positive MACD, clean balance sheet, on broker 2027 watchlists.",
+    "why_over_next_best": "Healthier trend and less extended than CSCO.",
+    "catalyst": "2027 internet pick lists",
+    "invalidation": "Consumer/travel slowdown data; break of uptrend"
+   },
+   "risk": {
+    "ticker": "ABNB",
+    "entry": 187.75,
+    "stop": 175.9176,
+    "stop_pct": 0.063,
+    "target": 197.1375,
+    "target_pct": 0.05,
+    "reward_risk": 0.79,
+    "margin_loss_at_stop": 0.3151,
+    "margin_pct_of_account": 0.0635,
+    "notional_pct_of_account": 0.3173,
+    "account_loss_at_stop": 0.02,
+    "approved": false,
+    "reasons": [
+     "reward/risk 0.79 is below the 1.5 minimum"
+    ]
+   },
+   "name": "Airbnb, Inc.",
+   "sector": "Consumer Cyclical",
+   "currency": "USD"
+  },
+  {
+   "candidate": {
+    "ticker": "CSCO",
+    "conviction": 3,
+    "expected_return_30d": 0.04,
+    "thesis": "Volume-confirmed breakout, 24% revenue growth, AI-security rotation benefits networking.",
+    "why_over_next_best": "Better blend and momentum than AMGN or PG, despite extension.",
+    "catalyst": "AI security/networking rotation",
+    "invalidation": "Breakout gap fill; renewed AI-infrastructure selloff"
+   },
+   "risk": {
+    "ticker": "CSCO",
+    "entry": 121.705,
+    "stop": 112.2784,
+    "stop_pct": 0.0775,
+    "target": 126.5732,
+    "target_pct": 0.04,
+    "reward_risk": 0.52,
+    "margin_loss_at_stop": 0.3873,
+    "margin_pct_of_account": 0.0516,
+    "notional_pct_of_account": 0.2582,
+    "account_loss_at_stop": 0.02,
+    "approved": false,
+    "reasons": [
+     "reward/risk 0.52 is below the 1.5 minimum"
+    ]
+   },
+   "name": "Cisco Systems, Inc.",
+   "sector": "Technology",
+   "currency": "USD"
+  }
+ ],
+ "reports": {
+  "fundamentals": {
+   "analyst": "fundamentals",
+   "as_of": "2026-12-14",
+   "market_view": "AI-infrastructure selloff (S&P -3.2% week to Dec 11) and weak payrolls lowering yields. Favour cheap, cash-rich growers with large target gaps and January earnings catalysts; penalise leveraged, low-growth or fully priced names.",
+   "cards": [
+    {
+     "ticker": "META",
+     "score": 3,
+     "confidence": 0.55,
+     "thesis": "18.8x forward P/E with 26% revenue growth, ~23% gap to target, JPM top 2027 pick; Jan 27 earnings inside window.",
+     "evidence": [
+      "Closed $687.34 Dec 11 vs $843 mean target",
+      "Fwd PE 18.8, op margin 37.8%, D/E 42",
+      "Rose ~10% in week S&P fell 3.16%"
+     ],
+     "key_risk": "AI capex guidance shock at Q4 print"
+    },
+    {
+     "ticker": "MSFT",
+     "score": 3,
+     "confidence": 0.5,
+     "thesis": "Rare de-rating: 18x forward for 19% revenue/32% EPS growth; ~33-45% below $637 target; earnings Jan 27.",
+     "evidence": [
+      "$476.88 Dec 8, 14.7% below 52-wk high",
+      "Fwd PE 18.0, PEG 1.39, op margin 47%",
+      "54 analysts, rec mean 1.34"
+     ],
+     "key_risk": "Capex crushes FCF ($3.0B); AI sentiment keeps falling"
+    },
+    {
+     "ticker": "LLY",
+     "score": 2,
+     "confidence": 0.5,
+     "thesis": "39% revenue growth at 27x forward, PEG 1.23; 15% dividend hike and new buyback signal confidence.",
+     "evidence": [
+      "Q1-27 dividend $1.99, +15%, new buyback (Dec 7 8-K)",
+      "Revenue growth 38.6%, op margin 51%",
+      "Target $1,510 ~11% above est. price"
+     ],
+     "key_risk": "GLP-1 pricing pressure; earnings Feb 3 outside window"
+    },
+    {
+     "ticker": "RR.L",
+     "score": 2,
+     "confidence": 0.35,
+     "thesis": "21% revenue growth, strong FCF, ~25% gap to 1,751p target; analysts strongly bullish.",
+     "evidence": [
+      "Rec mean 1.45 from 20 analysts",
+      "FCF \u00a34.6B, op margin 20.7%",
+      "Fwd PE 27.8 vs trailing 39.3"
+     ],
+     "key_risk": "Rich multiple; D/E 152; results not until Feb 25"
+    },
+    {
+     "ticker": "V",
+     "score": 1,
+     "confidence": 0.45,
+     "thesis": "Quality compounder, 25x forward with 22% EPS growth, modest leverage; Jan 26 earnings catalyst.",
+     "evidence": [
+      "Op margin 66%, FCF $21B",
+      "D/E 64, rec mean 1.48",
+      "Target $458 ~10% upside est."
+     ],
+     "key_risk": "Consumer spending slowdown after weak payrolls"
+    },
+    {
+     "ticker": "MA",
+     "score": 1,
+     "confidence": 0.4,
+     "thesis": "22% EPS growth, 60% margins, ~15% target gap; earnings Jan 28 within window.",
+     "evidence": [
+      "Rec mean 1.47 from 40 analysts",
+      "FCF $16.6B, ROE 231%",
+      "Fwd PE 28.4"
+     ],
+     "key_risk": "Premium multiple; D/E 355 on buybacks"
+    },
+    {
+     "ticker": "GE",
+     "score": 1,
+     "confidence": 0.35,
+     "thesis": "Aftermarket-driven growth, PEG 1.17, ~14% target gap; first earnings print in window (Jan 21).",
+     "evidence": [
+      "Rec mean 1.43",
+      "Revenue growth 15.9%",
+      "Target $377"
+     ],
+     "key_risk": "36x forward P/E leaves no room for misses"
+    },
+    {
+     "ticker": "CVX",
+     "score": 1,
+     "confidence": 0.35,
+     "thesis": "12x forward, fortress balance sheet, 3.6% yield, ~14% target gap; cheap defensive cash generator.",
+     "evidence": [
+      "Latest $213.16 vs $243 target",
+      "D/E 16.8, FCF $26B",
+      "EV/EBITDA 7.1"
+     ],
+     "key_risk": "Oil price decline"
+    },
+    {
+     "ticker": "COP",
+     "score": 1,
+     "confidence": 0.3,
+     "thesis": "Cheapest name in pack at 5.5x EV/EBITDA, PEG 0.59, sizeable target gap.",
+     "evidence": [
+      "Fwd PE 11.1",
+      "FCF $11.5B, D/E 35",
+      "Target $153.5"
+     ],
+     "key_risk": "Crude weakness; pure E&P beta"
+    },
+    {
+     "ticker": "DIS",
+     "score": 1,
+     "confidence": 0.3,
+     "thesis": "15.4x forward, PEG 0.61, earnings doubling; low leverage.",
+     "evidence": [
+      "Earnings growth 107%",
+      "Rec mean 1.58 from 32",
+      "D/E 40, FCF $7.5B"
+     ],
+     "key_risk": "Feb 1 earnings outside window; small target gap"
+    },
+    {
+     "ticker": "AMZN",
+     "score": 1,
+     "confidence": 0.35,
+     "thesis": "~30% gap to target but negative FCF and new convertible issuance cap near-term re-rating.",
+     "evidence": [
+      "$252.39 Dec 11 vs $327 target",
+      "FCF -$34.7B",
+      "$13B convertible notes plan"
+     ],
+     "key_risk": "AI capex backlash; earnings Feb 4 outside window"
+    },
+    {
+     "ticker": "VRTX",
+     "score": 1,
+     "confidence": 0.25,
+     "thesis": "Net-cash biotech, 38% op margins, ~13% target gap; EPS decline likely one-off.",
+     "evidence": [
+      "D/E 31, current ratio 2.3",
+      "Target $598",
+      "Earnings growth -39% (reported)"
+     ],
+     "key_risk": "Pipeline readout disappointment"
+    },
+    {
+     "ticker": "ABBV",
+     "score": 0,
+     "confidence": 0.3,
+     "thesis": "17.8x forward with ~11% target gap, but negative equity and noisy GAAP earnings.",
+     "evidence": [
+      "Fwd PE 17.8 vs trailing 49.7",
+      "Negative book value",
+      "FCF $17.7B"
+     ],
+     "key_risk": "Skyrizi/Rinvoq pricing; leverage"
+    },
+    {
+     "ticker": "REGN",
+     "score": 0,
+     "confidence": 0.3,
+     "thesis": "Cheap 14.4x forward with net cash, but price already near $1,011 target.",
+     "evidence": [
+      "D/E 8, current ratio 3.4",
+      "Revenue growth 36%",
+      "PEG 7.4"
+     ],
+     "key_risk": "Eylea erosion"
+    },
+    {
+     "ticker": "CSCO",
+     "score": 0,
+     "confidence": 0.3,
+     "thesis": "24% revenue growth at 20x forward, but small target gap and AI networking sentiment hit.",
+     "evidence": [
+      "Target $129",
+      "Rev growth 24.4%",
+      "PEG 4.5"
+     ],
+     "key_risk": "AI infrastructure selloff"
+    },
+    {
+     "ticker": "UNP",
+     "score": 0,
+     "confidence": 0.25,
+     "thesis": "Target gap ~17% but 5.6% short interest suggests merger-arb overhang.",
+     "evidence": [
+      "Short 5.6% of float",
+      "Op margin 40.8%",
+      "D/E 141"
+     ],
+     "key_risk": "Merger/regulatory outcome"
+    },
+    {
+     "ticker": "LMT",
+     "score": 0,
+     "confidence": 0.25,
+     "thesis": "18x forward, 2.4% yield, but thin 8% margins and D/E 204.",
+     "evidence": [
+      "Target $666",
+      "Profit margin 8.2%",
+      "Earnings Jan 26"
+     ],
+     "key_risk": "Program charges"
+    },
+    {
+     "ticker": "KO",
+     "score": 0,
+     "confidence": 0.3,
+     "thesis": "Defensive but 26x forward for 8% growth; fairly valued.",
+     "evidence": [
+      "PEG 2.57",
+      "Target $100.6",
+      "Rev growth 7.4%"
+     ],
+     "key_risk": "FX headwinds"
+    },
+    {
+     "ticker": "ABNB",
+     "score": 0,
+     "confidence": 0.25,
+     "thesis": "Clean balance sheet but PEG 4.1 and no catalyst in window.",
+     "evidence": [
+      "Fwd PE 29.6",
+      "D/E 27",
+      "Earnings Feb 11"
+     ],
+     "key_risk": "Travel slowdown"
+    },
+    {
+     "ticker": "BRK-B",
+     "score": 0,
+     "confidence": 0.2,
+     "thesis": "Fortress balance sheet but sparse coverage and falling earnings; no trigger.",
+     "evidence": [
+      "3 analysts, rec mean 2.75",
+      "Earnings growth -27.6%",
+      "FCF $52B"
+     ],
+     "key_risk": "Insurance losses"
+    },
+    {
+     "ticker": "SGE.L",
+     "score": 0,
+     "confidence": 0.25,
+     "thesis": "Target gap ~19% but D/E 493 and 0.66 current ratio unattractive at 5x.",
+     "evidence": [
+      "Fwd PE 17.4",
+      "D/E 492.9",
+      "Next results May 2027"
+     ],
+     "key_risk": "AI disruption of SME software"
+    },
+    {
+     "ticker": "REL.L",
+     "score": 0,
+     "confidence": 0.25,
+     "thesis": "Target gap ~18% offset by 2.7% revenue growth and D/E 710.",
+     "evidence": [
+      "Current ratio 0.45",
+      "Op margin 31.7%",
+      "Rec mean 1.59"
+     ],
+     "key_risk": "AI disruption fears for data/info"
+    },
+    {
+     "ticker": "AAPL",
+     "score": -1,
+     "confidence": 0.35,
+     "thesis": "31.6x forward, PEG 3.8, ~6% target gap; fully priced.",
+     "evidence": [
+      "Rec mean 2.16",
+      "Target $349",
+      "EPS growth 14%"
+     ],
+     "key_risk": "Strong iPhone print Jan 28"
+    },
+    {
+     "ticker": "COST",
+     "score": -1,
+     "confidence": 0.35,
+     "thesis": "41x forward on 3% net margin; multiple vulnerable, limited target gap.",
+     "evidence": [
+      "PEG 3.54",
+      "Target $1,114",
+      "Current ratio 0.83"
+     ],
+     "key_risk": "Strong monthly comps"
+    },
+    {
+     "ticker": "PG",
+     "score": -1,
+     "confidence": 0.35,
+     "thesis": "Flat earnings (0.8%) at 23x forward, PEG 6.6; Jan 22 print risk.",
+     "evidence": [
+      "Rev growth 4%",
+      "Target $178.6, small gap",
+      "Current ratio 0.72"
+     ],
+     "key_risk": "Defensive rotation bid"
+    },
+    {
+     "ticker": "HD",
+     "score": -1,
+     "confidence": 0.35,
+     "thesis": "2.8% EPS growth, PEG 244, D/E 342; housing weakness.",
+     "evidence": [
+      "Rev growth 4.9%",
+      "Fwd PE 21.7",
+      "D/E 341.7"
+     ],
+     "key_risk": "Lower yields revive housing"
+    },
+    {
+     "ticker": "IBM",
+     "score": -1,
+     "confidence": 0.3,
+     "thesis": "Price near $275 target, 4.7% revenue growth, D/E 185.",
+     "evidence": [
+      "Rec mean 2.23",
+      "Current ratio 0.86",
+      "Earnings Jan 27"
+     ],
+     "key_risk": "Software/AI beat"
+    },
+    {
+     "ticker": "ADP",
+     "score": -2,
+     "confidence": 0.4,
+     "thesis": "6% growth, tepid ratings, weak payrolls and lower rates hit employment and float income.",
+     "evidence": [
+      "Rec mean 2.55",
+      "Target $314, ~4% gap",
+      "Rev growth 6.1%"
+     ],
+     "key_risk": "Payroll rebound"
+    },
+    {
+     "ticker": "AMGN",
+     "score": -2,
+     "confidence": 0.4,
+     "thesis": "Trades above $445 mean target, weakest rating in pack, D/E 376.",
+     "evidence": [
+      "Rec mean 2.6",
+      "D/E 376",
+      "PEG 2.24"
+     ],
+     "key_risk": "Obesity pipeline news"
+    },
+    {
+     "ticker": "CMG",
+     "score": -2,
+     "confidence": 0.4,
+     "thesis": "Rallied 14% in a month to target; 28x forward with shrinking earnings.",
+     "evidence": [
+      "$40.80 Dec 9 vs $41.29 target",
+      "Earnings growth -6.2%",
+      "D/E 228, current ratio 0.81"
+     ],
+     "key_risk": "Momentum continues on traffic upgrades"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000045/lly-20260331.htm",
+    "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000081/lly-20260630.htm",
+    "https://stockanalysis.com/stocks/lly/",
+    "https://robinhood.com/us/en/stocks/LLY/",
+    "https://www.sec.gov/Archives/edgar/data/59478/000005947825000107/lly-20250321.htm",
+    "https://www.sec.gov/Archives/edgar/data/59478/000005947825000089/lly-20250307.htm",
+    "https://finance.yahoo.com/quote/LLY/history/",
+    "https://lilly.gcs-web.com/stock-information/historic-stock-lookup",
+    "https://journalarta.com/en/2026/12/07/eli-lilly-lly-stock-climbs-2-38-december-4-2026-up-2-3-in-five-sessions/",
+    "https://www.statmuse.com/money/ask/chevron-stock-price-10-year-chart",
+    "https://chevroncorp.gcs-web.com/stock-information/historical-price-lookup",
+    "https://stockanalysis.com/stocks/cvx/history/",
+    "https://finance.yahoo.com/energy/articles/exxon-chevron-stock-just-had-152728374.html",
+    "https://www.markets.com/instrument/chevron/",
+    "https://www.investing.com/equities/chevron-historical-data",
+    "https://247wallst.com/investing/2026/12/12/exxon-and-chevron-stock-just-had-their-worst-day-since-the-tariff-crash/",
+    "https://www.trefis.com/stock/xom/articles/631573/oil-fell-21-exxon-stock-9-what-s-priced-in/2026-12-07",
+    "https://www.digrin.com/stocks/detail/CVX/price",
+    "https://www.heygotrade.com/en/news/microsoft-msft-stock-news-december-9-2026/",
+    "https://microsoft.gcs-web.com/",
+    "https://www.zacks.com/stock/news/3039758/microsoft-msft-stock-sinks-as-market-gains-what-you-should-know",
+    "https://www.investing.com/equities/microsoft-corp-historical-data",
+    "https://finance.yahoo.com/quote/MSFT/history/",
+    "https://journalarta.com/en/2026/12/10/microsoft-msft-stock-slides-3-98-down-14/",
+    "https://journalarta.com/en/2026/12/07/microsoft-msft-stock-latest-slides-3-66-on-friday-down-16-in-a-month/",
+    "https://www.aries.com/us/en/stocks/MSFT",
+    "https://stockinvest.us/stock/MSFT",
+    "https://wisevoter.com/world/us/2026/12/09/microsoft-shares-fall-software-stock-decline",
+    "https://www.heygotrade.com/en/news/meta-meta-stock-news-december-14-2026/",
+    "https://www.heygotrade.com/en/news/meta-meta-stock-news-december-8-2026/",
+    "https://www.cnbc.com/quotes/META",
+    "https://finance.yahoo.com/markets/stocks/articles/meta-stock-rose-10-week-133333858.html",
+    "https://finance.yahoo.com/markets/stocks/articles/meta-stock-jumped-4-day-142826649.html",
+    "https://en.wikipedia.org/wiki/MetaX",
+    "https://www.trefis.com/stock/meta/articles/632044/buy-sell-or-hold-meta-stock-at-650/2026-12-08",
+    "https://www.benzinga.com/trading-ideas/movers/26/12/63852089/meta-stock-moves-lower-whats-going-on",
+    "https://www.foreignpolicyjournal.com/2026/12/12/meta-platforms-nasdaq-meta-surges-10-in-a-down-market-but-negative-free-cash-flow-clouds-the-celebration/",
+    "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-14-2026/",
+    "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-7-2026/",
+    "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-2-2026/",
+    "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-9-2026/",
+    "https://heygotrade.com/en/news/meta-meta-stock-news-december-14-2026",
+    "https://247wallst.com/investing/2026/12/11/amazon-just-signed-a-deal-for-over-70-rocket-launches-what-it-means-for-the-stock/",
+    "https://journalarta.com/en/2026/12/05/amazon-closes-at-254-52-leaving-its-50-day-average-as-the-first-test/",
+    "https://theoptimist.news/amazon-stock-price/",
+    "https://journalarta.com/en/2026/12/10/amazon-news-today-aws-robots-amzn-stock/",
+    "https://www.gurufocus.com/news/9248455/chipotle-cmg-stock-jumps-6-on-upbeat-jpmorgan-and-bernstein-research",
+    "https://www.gurufocus.com/news/9248737/chipotle-mexican-grill-inc-cmg-shares-surge-70-what-gf-score-of-90-tells-investors",
+    "https://finance.yahoo.com/markets/article/chipotle-stock-rallies-as-wall-street-sees-upside-in-sauces-chili-crisp-152958799.html",
+    "https://finance.yahoo.com/markets/stocks/articles/chipotle-stock-just-hit-highest-172842450.html",
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64008909/chipotle-stock-jumps-whats-going-on-2",
+    "https://news.jkn.co.kr/editions/english/post/1154734",
+    "https://247wallst.com/investing/2026/12/10/chipotle-stock-just-hit-its-highest-close-since-january-time-to-take-profits/",
+    "https://aroundprague.cz/en/news/us/why-is-chipotle-stock-down-today-shares-slide-7-after-a-50-run-as-debt",
+    "https://api.finexus.net/api/news/earnings/135884/html",
+    "https://www.quantisnow.com/company/CMG",
+    "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000127/lly-20261207.htm",
+    "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000043/q126lillysalesandearningsp.htm",
+    "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm",
+    "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000077/q226lillysalesandearningsp.htm",
+    "https://finance.yahoo.com/healthcare/articles/eli-lilly-29-2026-december-162058433.html",
+    "https://www.gurufocus.com/news/9243582/eli-lilly-lly-approves-record-30-billion-share-buyback",
+    "https://www.gurufocus.com/news/9242809/eli-lilly-lly-raises-quarterly-dividend-15-and-authorizes-30-billion-share-buyback",
+    "https://www.morningstar.com/stocks/xnys/lly/quote",
+    "https://www.nasdaq.com/articles/eli-lilly-and-company-declared-quarterly-cash-dividend-and-authorized-new-share-repurchase",
+    "https://orientink.substack.com/p/ai-selloff-erases-weeks-gains-as",
+    "https://thevitoreport.substack.com/p/last-week-in-review-1262026",
+    "https://fivehoursahead.substack.com/p/the-week-went-nowhere-in-one-afternoon",
+    "https://admiralmarkets.com/analytics/traders-blog/data-center-stocks-nscale-pause-ai-sell-off",
+    "https://stockanalysis.com/news/stocks-fall-chip-selloff-openai-nvidia-jobs/",
+    "https://marketintellabs.com/research/stock-market-week-ai-selloff-sp500-down",
+    "https://thecompanychronicle.com/story/stocks-close-openai-nvidia-nasdaq-chips-slide-sp-500-flat-week-december-4-2026",
+    "https://moneymorning.com/2026/12/07/monday-market-pulse-december-7-2026",
+    "https://que.com/the-week-that-went-nowhere-fridays-ai-selloff-erases-a-week-of-gains-as-investors-brace-for-the-fed/"
+   ]
+  },
+  "technicals": {
+   "analyst": "technicals",
+   "as_of": "2026-12-14",
+   "market_view": "Leadership in healthcare, payments, staples and RELX; mega-cap tech (MSFT, AAPL) and energy under heavy distribution. Many leaders resting on low volume, a constructive pause. Favour tight-ATR trend names near highs.",
+   "cards": [
+    {
+     "ticker": "REL.L",
+     "score": 4,
+     "confidence": 0.6,
+     "thesis": "Clean, accelerating uptrend near highs with rising MACD and RSI below 70; low ATR suits a tight stop.",
+     "evidence": [
+      "RSI 65.2, MACD hist +10.2, 5.3% below 52w high",
+      "3m +28.4%, 6m +39.1%, above rising 50/200 SMA",
+      "ATR 2.1% of price"
+     ],
+     "key_risk": "9% above 50-day SMA; a pullback to it is possible"
+    },
+    {
+     "ticker": "REGN",
+     "score": 3,
+     "confidence": 0.55,
+     "thesis": "Strongest trend in pack, 2.7% from highs, consolidating above a steep 50-day; momentum intact but stretched.",
+     "evidence": [
+      "6m +69.4%, 3m +34.4%, 1m +9.4%",
+      "RSI 67.3, MACD hist +0.45 (flattening)",
+      "Price 15.6% above SMA50, ATR 2.6%"
+     ],
+     "key_risk": "Extended above 50-day; biotech headline gap risk"
+    },
+    {
+     "ticker": "DIS",
+     "score": 3,
+     "confidence": 0.5,
+     "thesis": "Breaking to new highs with low volatility; tight 2x ATR stop is efficient for leverage.",
+     "evidence": [
+      "1% below 52w high, 1m +12.1%, 3m +24.6%",
+      "ATR 1.9%, 60d vol 22.6%",
+      "RSI 70.8 with volume ratio 0.98"
+     ],
+     "key_risk": "RSI above 70; short-term overbought consolidation likely"
+    },
+    {
+     "ticker": "V",
+     "score": 2,
+     "confidence": 0.55,
+     "thesis": "Steady uptrend near highs, shallow low-volume pullback; low ATR allows a tight stop.",
+     "evidence": [
+      "2.6% below 52w high, RSI 56",
+      "6m +33.3%, above 50/200 SMA",
+      "ATR 1.9%, 5d vol 0.73x avg"
+     ],
+     "key_risk": "MACD slightly negative; consolidation may extend"
+    },
+    {
+     "ticker": "AMGN",
+     "score": 2,
+     "confidence": 0.5,
+     "thesis": "Strong 3- and 6-month momentum, resting 3% below highs on light volume.",
+     "evidence": [
+      "3m +27%, 6m +36.8%",
+      "RSI 56, 2.95% below 52w high",
+      "Volume 0.65x 50d during pullback"
+     ],
+     "key_risk": "Sector rotation out of biotech/pharma"
+    },
+    {
+     "ticker": "PG",
+     "score": 2,
+     "confidence": 0.5,
+     "thesis": "Defensive leader in clean uptrend with lowest-tier ATR; ideal for tight leveraged stop.",
+     "evidence": [
+      "3m +19.1%, 2.7% below 52w high",
+      "ATR 1.5%, RSI 58.1",
+      "Above rising SMA50 164.8 and SMA200 149.7"
+     ],
+     "key_risk": "Risk-on rotation away from staples"
+    },
+    {
+     "ticker": "ABNB",
+     "score": 2,
+     "confidence": 0.45,
+     "thesis": "Uptrend with positive MACD and normal volume, 5% below highs; higher ATR trims score.",
+     "evidence": [
+      "6m +35.1%, 1m +3.7%",
+      "MACD hist +0.61, RSI 57.7",
+      "ATR 3.2%, 60d vol 43.7%"
+     ],
+     "key_risk": "High volatility can trigger the 2x ATR stop"
+    },
+    {
+     "ticker": "MA",
+     "score": 1,
+     "confidence": 0.45,
+     "thesis": "Healthy trend near highs but weaker short-term momentum than V.",
+     "evidence": [
+      "3.5% below 52w high, 6m +34.6%",
+      "MACD hist -1.86, 5d -2.4%",
+      "ATR 1.9%"
+     ],
+     "key_risk": "Pullback deepening toward 50-day SMA at 637"
+    },
+    {
+     "ticker": "ADP",
+     "score": 1,
+     "confidence": 0.4,
+     "thesis": "Strong 6-month trend, orderly pullback on low volume; awaiting MACD turn.",
+     "evidence": [
+      "6m +40.9%, 4.5% below high",
+      "RSI 52.9, MACD hist -1.13",
+      "ATR 2.0%"
+     ],
+     "key_risk": "Momentum fading after large 6-month run"
+    },
+    {
+     "ticker": "ABBV",
+     "score": 1,
+     "confidence": 0.4,
+     "thesis": "Long-term uptrend, basing at 50-day SMA with low volatility.",
+     "evidence": [
+      "6m +32.2%, 4.6% below high",
+      "Price 289 vs SMA50 286.8",
+      "ATR 2.1%, RSI 49.9"
+     ],
+     "key_risk": "Break below 50-day SMA"
+    },
+    {
+     "ticker": "CSCO",
+     "score": 1,
+     "confidence": 0.4,
+     "thesis": "Volume-confirmed breakout, but extended and volatile; wide stop penalised.",
+     "evidence": [
+      "1m +19.3%, 5d +10%, volume 1.24x",
+      "RSI 69.4, 15% above SMA50",
+      "ATR 3.9%"
+     ],
+     "key_risk": "Breakout gap fill; mean reversion"
+    },
+    {
+     "ticker": "IBM",
+     "score": 1,
+     "confidence": 0.4,
+     "thesis": "Momentum turning up on rising volume, but 17% below highs and ATR high.",
+     "evidence": [
+      "1m +11.4%, volume 1.32x 50d",
+      "MACD hist +2.54, RSI 61.4",
+      "ATR 3.6%"
+     ],
+     "key_risk": "Overhead supply below the 52w high"
+    },
+    {
+     "ticker": "META",
+     "score": 1,
+     "confidence": 0.3,
+     "thesis": "Positive MACD recovery above both SMAs, but chop and high volatility.",
+     "evidence": [
+      "MACD hist +7.49, 1m +7.4%",
+      "3m flat, 14% below high",
+      "ATR 3.9%, 60d vol 49%"
+     ],
+     "key_risk": "Tech-sector weakness; wide stop needed"
+    },
+    {
+     "ticker": "SGE.L",
+     "score": 0,
+     "confidence": 0.35,
+     "thesis": "Long-term trend up but stalling at 50-day SMA; no fresh momentum.",
+     "evidence": [
+      "6m +43%, 1m -2.5%",
+      "RSI 50, MACD hist -1.65",
+      "Price 1150 vs SMA50 1141.7"
+     ],
+     "key_risk": "50-day SMA failure"
+    },
+    {
+     "ticker": "LLY",
+     "score": 0,
+     "confidence": 0.35,
+     "thesis": "Uptrend intact but short-term momentum negative; pullback in progress.",
+     "evidence": [
+      "3m +21%, 7% below high",
+      "MACD hist -8.08, 5d -3.9%",
+      "ATR 2.75%"
+     ],
+     "key_risk": "Slide to 50-day SMA at 1337"
+    },
+    {
+     "ticker": "GE",
+     "score": 0,
+     "confidence": 0.3,
+     "thesis": "Recovering above SMAs with positive MACD, but no golden cross yet.",
+     "evidence": [
+      "SMA50 319 < SMA200 324",
+      "MACD hist +0.73, 12.7% below high",
+      "6m -0.6%"
+     ],
+     "key_risk": "Failed recovery below 200-day SMA"
+    },
+    {
+     "ticker": "RR.L",
+     "score": 0,
+     "confidence": 0.3,
+     "thesis": "Short-term bounce with strong MACD, but medium-term trend flat and no golden cross.",
+     "evidence": [
+      "MACD hist +9.1, 1m +4.7%",
+      "SMA50 1330 < SMA200 1346",
+      "3m -1.8%, ATR 3.1%"
+     ],
+     "key_risk": "Bounce fails at prior highs"
+    },
+    {
+     "ticker": "LMT",
+     "score": 0,
+     "confidence": 0.3,
+     "thesis": "Trend up but momentum flat and participation very light.",
+     "evidence": [
+      "Volume 0.51x 50d",
+      "MACD hist -0.28, RSI 52.9",
+      "10.8% below high"
+     ],
+     "key_risk": "Defence-sector news shocks"
+    },
+    {
+     "ticker": "VRTX",
+     "score": 0,
+     "confidence": 0.3,
+     "thesis": "Sideways near 50-day SMA, little momentum, high ATR for the lack of trend.",
+     "evidence": [
+      "3m +3.6%, RSI 49.4",
+      "Volume 0.52x 50d",
+      "ATR 3.2%"
+     ],
+     "key_risk": "Range breakdown"
+    },
+    {
+     "ticker": "CMG",
+     "score": 0,
+     "confidence": 0.25,
+     "thesis": "Modest uptrend but volatile and losing momentum.",
+     "evidence": [
+      "ATR 3.8%, 60d vol 45%",
+      "5d -3.7%, MACD hist -0.11",
+      "10.6% below high"
+     ],
+     "key_risk": "Volatility hitting the stop"
+    },
+    {
+     "ticker": "HD",
+     "score": -1,
+     "confidence": 0.35,
+     "thesis": "Weak 6-month trend, negative MACD, 12% below highs; no leadership.",
+     "evidence": [
+      "6m +4.9%, 5d -3.2%",
+      "MACD hist -2.41, RSI 47.1",
+      "11.8% below 52w high"
+     ],
+     "key_risk": "Housing-data rally"
+    },
+    {
+     "ticker": "COST",
+     "score": -1,
+     "confidence": 0.35,
+     "thesis": "Sharp weekly selloff with strongly negative MACD; trend weakening.",
+     "evidence": [
+      "5d -5.6%, MACD hist -9.99",
+      "RSI 42.2, 7.4% below high",
+      "6m only +9%"
+     ],
+     "key_risk": "Quick rebound off 50-day SMA support"
+    },
+    {
+     "ticker": "KO",
+     "score": -1,
+     "confidence": 0.35,
+     "thesis": "Slipped below 50-day SMA with negative momentum.",
+     "evidence": [
+      "Price 93.05 < SMA50 93.82",
+      "1m -4%, RSI 41",
+      "MACD hist -0.46"
+     ],
+     "key_risk": "Defensive bid returns"
+    },
+    {
+     "ticker": "AMZN",
+     "score": -1,
+     "confidence": 0.4,
+     "thesis": "Directionless, below 50-day, weak momentum and high ATR.",
+     "evidence": [
+      "Below SMA50 256.5, 1m -5.3%",
+      "6m +2.9%, 11.8% below high",
+      "ATR 3.35%"
+     ],
+     "key_risk": "Sharp tech rebound"
+    },
+    {
+     "ticker": "BRK-B",
+     "score": -1,
+     "confidence": 0.35,
+     "thesis": "Losing momentum, drifting toward 50-day SMA; laggard profile.",
+     "evidence": [
+      "1m -4.6%, RSI 44.4",
+      "MACD hist -3.49",
+      "Only 1% above SMA50"
+     ],
+     "key_risk": "Defensive rotation favours it"
+    },
+    {
+     "ticker": "AAPL",
+     "score": -2,
+     "confidence": 0.45,
+     "thesis": "Broke below 50-day SMA on persistent selling; downward momentum.",
+     "evidence": [
+      "Price 334 < SMA50 345.8",
+      "1m -5.8%, 5d -4.3%, RSI 37.4",
+      "MACD hist -2.15"
+     ],
+     "key_risk": "Oversold bounce"
+    },
+    {
+     "ticker": "UNP",
+     "score": -2,
+     "confidence": 0.45,
+     "thesis": "Below 50-day with accelerating declines; flat 3-month trend.",
+     "evidence": [
+      "1m -6.3%, 5d -5.2%",
+      "RSI 38.6, below SMA50 292.5",
+      "3m +0.4%"
+     ],
+     "key_risk": "Mean-reversion bounce near SMA200 275"
+    },
+    {
+     "ticker": "CVX",
+     "score": -3,
+     "confidence": 0.5,
+     "thesis": "Steep energy breakdown testing 200-day SMA; momentum firmly negative.",
+     "evidence": [
+      "5d -7%, 1m -8.1%, RSI 29.2",
+      "Below SMA50 214.9, near SMA200 195.7",
+      "15.9% below high"
+     ],
+     "key_risk": "Oversold bounce off 200-day SMA"
+    },
+    {
+     "ticker": "COP",
+     "score": -3,
+     "confidence": 0.5,
+     "thesis": "Sharp sector selloff, below 50-day, nearing 200-day; higher volatility than CVX.",
+     "evidence": [
+      "5d -7%, 3m -9.8%",
+      "RSI 31.6, 17.5% below high",
+      "ATR 2.9%, volume 0.93x"
+     ],
+     "key_risk": "Oil price spike reversal"
+    },
+    {
+     "ticker": "MSFT",
+     "score": -4,
+     "confidence": 0.6,
+     "thesis": "Broken chart: below both SMAs, heavy 1-month decline, no reversal signal.",
+     "evidence": [
+      "1m -16.5%, 3m -12.1%",
+      "Below SMA50 508.7 and SMA200 447.4",
+      "21.9% below high, RSI 30.9"
+     ],
+     "key_risk": "Violent oversold short-covering rally"
+    }
+   ],
+   "sources": []
+  },
+  "news": {
+   "analyst": "news",
+   "as_of": "2026-12-14",
+   "market_view": "Fed hiked to 4.00-4.25% with more priced for 2027; CPI 3.7%. Nvidia-led AI sell-off hurting megacap tech. Oil at August lows on Iran peace hopes. Favor defensive names with their own catalysts; Q4 earnings in late January.",
+   "cards": [
+    {
+     "ticker": "LLY",
+     "score": 3,
+     "confidence": 0.55,
+     "thesis": "Foundayo diabetes approval widens oral GLP-1 market; defensive growth amid tech sell-off; JPM conference guidance in January is a likely positive catalyst.",
+     "evidence": [
+      "FDA approved Foundayo for T2D Dec 11; A1C -1.9pts vs 1.5 for Novo's pill",
+      "Foundayo approved in 14 countries, more decisions through 2027",
+      "Defensive healthcare favored after S&P lost $1.9T on Dec 10"
+     ],
+     "key_risk": "GLP-1 pricing or policy headlines; crowded long after winning streak"
+    },
+    {
+     "ticker": "MA",
+     "score": 1,
+     "confidence": 0.4,
+     "thesis": "Higher prices lift nominal card volumes; CEO sees 2027 growth accelerating; a rate cap hits issuers, not networks.",
+     "evidence": [
+      "Meyer sees global growth accelerating in 2027 (Bloomberg, Dec 13)",
+      "Trump/Sanders back 10% card APR cap; average card rate 19.8%",
+      "Buffett fully exited MA in 2026 (headline overhang)"
+     ],
+     "key_risk": "Rate-cap headlines; Q4 earnings ~Jan 29 at window edge"
+    },
+    {
+     "ticker": "V",
+     "score": 1,
+     "confidence": 0.4,
+     "thesis": "Dividend raised 16% and $20.5B buyback; benefits from higher prices; card-cap headlines are noise for networks.",
+     "evidence": [
+      "Dividend +16% after $20.5B buyback",
+      "Planned French data centre to process EU payments",
+      "10% APR cap mainly an issuer (bank) risk"
+     ],
+     "key_risk": "Cyberthreat incident; earnings ~late Jan, binary at 5x"
+    },
+    {
+     "ticker": "META",
+     "score": 1,
+     "confidence": 0.35,
+     "thesis": "Muse traction is real but AI-capex worries and the tech sell-off cap upside before late-January earnings.",
+     "evidence": [
+      "Citi: Muse 7-day US retention 41%, ~3x rival apps",
+      "Hyperscaler capex seen at $1.4T in 2027",
+      "Cathie Wood sold $10.9M; outage Dec 14"
+     ],
+     "key_risk": "Q4 print/capex guide ~Jan 27; AI sentiment unwinds"
+    },
+    {
+     "ticker": "AMGN",
+     "score": 0,
+     "confidence": 0.25,
+     "thesis": "No near-term company catalyst found; defensive dividend appeal offset by recent weakness.",
+     "evidence": [
+      "Fell 2.11% on Dec 10",
+      "Five-year run +156%",
+      "Only routine dividend/valuation headlines"
+     ],
+     "key_risk": "Obesity-pipeline (MariTide) news either way"
+    },
+    {
+     "ticker": "ABNB",
+     "score": 1,
+     "confidence": 0.3,
+     "thesis": "Named among stocks to watch in a tough market as brokers set 2027 internet picks, but rate hikes weigh on consumer spending.",
+     "evidence": [
+      "IBD: one of 5 stocks to watch in tough market (Dec 12)",
+      "Piper and JPM published 2027 internet picks Dec 11",
+      "Fed hiking with 3.7% CPI squeezes discretionary spending"
+     ],
+     "key_risk": "Travel demand slowdown amid rising rates"
+    },
+    {
+     "ticker": "AAPL",
+     "score": 2,
+     "confidence": 0.5,
+     "thesis": "Brokers raising targets for the iPhone 20th-anniversary cycle; seen as relatively safe megacap during the AI sell-off.",
+     "evidence": [
+      "Citi PT $365 to $400, ~18% upside, Buy (Dec 14)",
+      "Goldman made similar target hikes",
+      "Biggest product push in years ahead"
+     ],
+     "key_risk": "Memory cost squeeze; earnings ~Jan 28 binary"
+    },
+    {
+     "ticker": "COST",
+     "score": -1,
+     "confidence": 0.4,
+     "thesis": "Valuation downgrade after ~25% rally; little new upside news before December sales report.",
+     "evidence": [
+      "Jefferies cut to Hold, PT $1,100 (Dec 14)",
+      "Stock ~$1,041 after ~25% YTD gain",
+      "Adjusted EPS growth 13.6% already reflected"
+     ],
+     "key_risk": "Strong December comps or special dividend surprise"
+    },
+    {
+     "ticker": "CSCO",
+     "score": 1,
+     "confidence": 0.3,
+     "thesis": "Nvidia scandal and cyber worries shift attention to networking and AI security; Arista upgrade supports the group.",
+     "evidence": [
+      "Nvidia scandal puts Cisco/AI security in focus (Dec 12)",
+      "Arista added to JPM focus list, +4%",
+      "Rising cybersecurity concern after outages"
+     ],
+     "key_risk": "AI networking capex cuts if AI trade keeps unwinding"
+    },
+    {
+     "ticker": "REGN",
+     "score": 1,
+     "confidence": 0.35,
+     "thesis": "Positive CHMP opinion for Pasatru and partner Sanofi refocusing on immunology; JPM conference in January as catalyst.",
+     "evidence": [
+      "Positive CHMP opinion for Pasatru (heterotopic ossification)",
+      "Sanofi cut a fifth of pipeline, focus on immunology",
+      "Eylea trends mixed"
+     ],
+     "key_risk": "Eylea erosion data at January guidance"
+    },
+    {
+     "ticker": "GE",
+     "score": -2,
+     "confidence": 0.45,
+     "thesis": "Failed GE9X seal fix pushes 777X timing back further; more negative program headlines likely before Q4 print.",
+     "evidence": [
+      "GE9X mid-seal fix failed validation testing (Dec 14)",
+      "GE pursuing alternative seal design; Boeing assessing impact",
+      "777X 2027 deliveries now at risk"
+     ],
+     "key_risk": "Overreaction rebound; strong LEAP aftermarket at Q4 earnings"
+    },
+    {
+     "ticker": "LMT",
+     "score": -1,
+     "confidence": 0.3,
+     "thesis": "Iran and Russia-Ukraine peace hopes shrink the geopolitical premium; strong cash flow only partly offsets.",
+     "evidence": [
+      "Oil at August lows on US-Iran peace hopes",
+      "Russia-Ukraine 2027 end-of-war talk",
+      "Expects up to $8B FCF this year"
+     ],
+     "key_risk": "Ceasefire collapse; earnings ~late Jan"
+    },
+    {
+     "ticker": "ADP",
+     "score": 2,
+     "confidence": 0.4,
+     "thesis": "Higher rates lift float income on client funds; recent upgrade and raised outlook; defensive in risk-off.",
+     "evidence": [
+      "JPMorgan upgraded ADP to Neutral (Dec 9)",
+      "Raised outlook (Simply Wall St, Dec 9)",
+      "Fed hiked to 4.00-4.25%, more priced for 2027"
+     ],
+     "key_risk": "Weak jobs data hitting pays-per-control"
+    },
+    {
+     "ticker": "DIS",
+     "score": 1,
+     "confidence": 0.35,
+     "thesis": "Morgan Stanley sees more upside; cost discipline and new partnerships help; no binary event in window.",
+     "evidence": [
+      "Up 21% in a year; MS sees more upside (Dec 12)",
+      "Seeking to renew Kimmel at lower cost (WSJ)",
+      "Named first head of commercial partnerships"
+     ],
+     "key_risk": "Consumer slowdown hits parks"
+    },
+    {
+     "ticker": "SGE.L",
+     "score": 1,
+     "confidence": 0.35,
+     "thesis": "BofA top European tech pick for 2027 with 10% organic growth guide, though AI-disruption fears weigh on software.",
+     "evidence": [
+      "BofA top European tech picks 2027 (Dec 10)",
+      "FY27 organic revenue growth guide ~10%",
+      "\u00a3100m restructuring plan"
+     ],
+     "key_risk": "AI-disruption selling in software"
+    },
+    {
+     "ticker": "MSFT",
+     "score": -1,
+     "confidence": 0.35,
+     "thesis": "Azure outage, OpenAI exposure and capex concerns during the AI sell-off; earnings at window end are a binary risk.",
+     "evidence": [
+      "Azure outage Dec 14 (not a cyberattack)",
+      "Hyperscaler capex seen at $1.4T in 2027",
+      "OpenAI revenue disappointment fed Dec 4 chip sell-off"
+     ],
+     "key_risk": "Strong Azure print ~Jan 27"
+    },
+    {
+     "ticker": "HD",
+     "score": -1,
+     "confidence": 0.35,
+     "thesis": "Fed hikes and higher mortgage rates hurt housing turnover; Lowe's AI selling tools draw unfavorable comparisons.",
+     "evidence": [
+      "Fed second hike to 4.00-4.25%",
+      "Lowe's AI shoppers convert 3x more",
+      "Only dividend-income headlines, no catalyst"
+     ],
+     "key_risk": "Rotation into defensive dividend payers"
+    },
+    {
+     "ticker": "KO",
+     "score": 0,
+     "confidence": 0.3,
+     "thesis": "Defensive winner since the sell-off, but overvaluation warnings and no catalyst before February earnings.",
+     "evidence": [
+      "Rose since the sell-off began (Motley Fool)",
+      "MarketBeat flags overvaluation after 2026 rally",
+      "Putin spared bottler Multon at Trump's request"
+     ],
+     "key_risk": "Rotation back into tech"
+    },
+    {
+     "ticker": "AMZN",
+     "score": 1,
+     "confidence": 0.3,
+     "thesis": "A bank sees AWS AI growth accelerating; holiday retail supports; AI-trade weakness limits upside.",
+     "evidence": [
+      "Bank sees big 2027 gains on AWS acceleration (Yahoo, Dec 14)",
+      "Megacaps recouping losses Dec 14 (Reuters)",
+      "Brad Smith national-lab compute idea seen as negative for AWS"
+     ],
+     "key_risk": "AI capex sentiment; earnings likely after window"
+    },
+    {
+     "ticker": "VRTX",
+     "score": -1,
+     "confidence": 0.35,
+     "thesis": "Povetacicept decision delayed up to 3 months, removing a near-term catalyst; new pain-drug competitor.",
+     "evidence": [
+      "FDA extended PDUFA up to 3 months (Nov 24, major amendment)",
+      "Niroda launched to challenge Vertex in pain",
+      "Vera Therapeutics slump hits IgAN sentiment"
+     ],
+     "key_risk": "Early approval or strong JPM guidance"
+    },
+    {
+     "ticker": "PG",
+     "score": -1,
+     "confidence": 0.3,
+     "thesis": "Weakening consumer and 3.7% inflation squeeze volumes before late-January earnings.",
+     "evidence": [
+      "Zacks: brand strength tested as spending softens",
+      "November CPI 3.7%",
+      "Q2 FY27 earnings ~Jan 22 (estimated)"
+     ],
+     "key_risk": "Defensive buying"
+    },
+    {
+     "ticker": "BRK-B",
+     "score": 1,
+     "confidence": 0.4,
+     "thesis": "Huge cash pile earns more as rates rise; defensive in tech sell-off; Abel buybacks possible.",
+     "evidence": [
+      "Fed at 4.00-4.25%, more hikes priced",
+      "Abel expected to spend billions in 2027",
+      "Exited MA and V positions in 2026"
+     ],
+     "key_risk": "Insurance loss events"
+    },
+    {
+     "ticker": "RR.L",
+     "score": 2,
+     "confidence": 0.45,
+     "thesis": "New UK submarine reactor contract and Deutsche Bank top pick; avoids GE9X issues; momentum stock.",
+     "evidence": [
+      "UK awarded $773M submarine reactor core contract (Reuters, Dec 14)",
+      "Deutsche Bank 2027 aerospace/defence buy list",
+      "FTSE near record"
+     ],
+     "key_risk": "Peace-driven defence de-rating"
+    },
+    {
+     "ticker": "CVX",
+     "score": -1,
+     "confidence": 0.4,
+     "thesis": "Crude at August lows on Iran peace hopes; analysts cutting targets; Guyana FCF cushions downside.",
+     "evidence": [
+      "Brent -3.6% to $86.92 Dec 11, lowest since August",
+      "Analyst trims XOM/CVX/COP targets, keeps Buy",
+      "Guyana scaling supports FCF"
+     ],
+     "key_risk": "Iran ceasefire collapse spikes oil"
+    },
+    {
+     "ticker": "COP",
+     "score": -2,
+     "confidence": 0.4,
+     "thesis": "Pure-play producer with highest crude sensitivity as geopolitical premium unwinds.",
+     "evidence": [
+      "Brent fell ~5% to below $85 on Iran de-escalation",
+      "Equinor -7% on oil drop Dec 11",
+      "MS still favors COP relatively as oil momentum cools"
+     ],
+     "key_risk": "Binary geopolitics: Iran deal failure"
+    },
+    {
+     "ticker": "CMG",
+     "score": 0,
+     "confidence": 0.3,
+     "thesis": "AI kitchen rollout and 46% rebound already priced; inflation pressures diners; earnings after window.",
+     "evidence": [
+      "Accelerated AI prep-tech rollout; named VP of AI",
+      "Stock rebounded 46%",
+      "CPI 3.7% squeezes restaurant spending"
+     ],
+     "key_risk": "Traffic data surprises"
+    },
+    {
+     "ticker": "UNP",
+     "score": 0,
+     "confidence": 0.3,
+     "thesis": "Merger review drags on; no regulatory decision in window; January earnings the only event.",
+     "evidence": [
+      "STB statutory merger deadline Aug 28, 2027",
+      "STB set timeline for 54 condition requests (Dec 11)",
+      "Environmental review meetings in January"
+     ],
+     "key_risk": "Q4 volumes/guide ~Jan 22"
+    },
+    {
+     "ticker": "ABBV",
+     "score": -1,
+     "confidence": 0.4,
+     "thesis": "Positive lymphoma data offset by US filing delay and Oruka once-yearly drug threatening Skyrizi franchise.",
+     "evidence": [
+      "Epcoritamab cut progression/death risk 60% (Dec 14)",
+      "Dec 4: US submission of epco+R-CHOP delayed",
+      "Oruka +23% on once-a-year psoriasis data vs 12-week Skyrizi"
+     ],
+     "key_risk": "Market dismisses early-stage Oruka threat"
+    },
+    {
+     "ticker": "IBM",
+     "score": 1,
+     "confidence": 0.35,
+     "thesis": "Held up through the sell-off; $30B quantum revenue target gives a new storyline; late-January earnings a binary risk.",
+     "evidence": [
+      "Among 4 stocks up since sell-off began",
+      "Sees $30B annual quantum revenue within a decade",
+      "Positioned for stricter AI safety rules"
+     ],
+     "key_risk": "Software/consulting miss at earnings ~Jan 21"
+    },
+    {
+     "ticker": "REL.L",
+     "score": 0,
+     "confidence": 0.25,
+     "thesis": "No fresh news since November; AI-disruption doubts versus Elsevier strength roughly cancel out.",
+     "evidence": [
+      "Elsevier STM growth accelerated to 6%",
+      "Fund exit citing generative AI headwinds",
+      "No dated catalyst before February results"
+     ],
+     "key_risk": "AI disruption selloff in info services"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000132/gmab_20261015xex99d1.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000177/gmab_20261204xex99d1.htm",
+    "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000002/gmab_20260116xex99d1.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000100/gmab_20260629xex99d1.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000108/gmab-20260630.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000076/genmabinterimreportq12026.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000146/genmabinterimreportq32026.htm",
+    "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial",
+    "https://ir.genmab.com/news-releases/news-release-details/genmab-and-abbvie-provide-update-epcoritamab-regulatory-timeline",
+    "https://qz.com/abbvie-genmab-epcoritamab-lymphoma-trial-progression-121426",
+    "https://railfan.com/stb-sets-timeline-for-merger-review/",
+    "https://www.wowt.com/2026/08/19/new-timeline-set-union-pacific-norfolk-southern-merger-proceedings/",
+    "https://www.thompsonhine.com/insights/stb-lifts-abeyance-in-union-pacific-norfolk-southern-merger-and-sets-procedural-schedule/",
+    "https://wwd.com/sourcing-journal/logistics/union-pacific-norfolk-southern-merger-stb-review-resumes-rail-1239143795/",
+    "https://www.lexology.com/library/detail.aspx?g=66fd77b7-65f7-4cb4-9446-f67f55e547b4",
+    "https://www.hlc.com/en/publications/all-aboard-surface-transportation-board-stb-issues-procedural-schedule-in-union-pacificnorfolk",
+    "https://www.railway.supply/union-pacific-norfolk-southern-merger-opposition-due-nov-18/",
+    "https://www.dailytraderinsights.com/2026/08/26/up-ns-decision-pushed-to-h2-2027/",
+    "https://www.up.com/announcements/customer-news/2026/CN2026-23",
+    "https://www.aol.com/articles/oil-price-falls-lowest-since-131902000.html",
+    "https://ground.news/article/oil-prices-fall-on-hopes-of-reduced-us-iran-hostilities_90f79e",
+    "https://startupfortune.com/oil-falls-to-its-lowest-since-august-as-the-house-votes-to-rein-in-the-iran-war/",
+    "https://en.wikipedia.org/wiki/2020%E2%80%932022_world_oil_market_chronology",
+    "https://www.thebrief.news/en/standard/article/52691/oil-prices-fall-to-lowest-since-august-on-hopes-of-easing-iran-conflict",
+    "https://ancstockinvestments.com/blog/2026/12/12/oil-price-four-month-low/",
+    "https://rocketnews.com/2026/12/oil-price-falls-to-lowest-since-august-on-iran-war-peace-hopes/",
+    "https://time.news/oil-prices-drop-to-lowest-since-august-on-hopes-of-iran-war-de-escalation/",
+    "https://www.archyde.com/oil-prices-plunge-6-to-lowest-level-since-august/",
+    "https://theweek.com/personal-finance/credit-cards-should-rates-be-capped",
+    "https://www.kget.com/national-news/what-would-a-10-credit-card-rate-cap-mean-for-borrowers/",
+    "https://finance.yahoo.com/economy/policy/articles/bernie-sanders-wants-10-cap-100401931.html",
+    "https://www.centraloregondaily.com/news/consumer/bernie-sanders-wants-a-10-cap-on-card-rates-so-does-donald-trump/article_196a43eb-ccff-5250-add9-2122625e19e5.html",
+    "https://time.com/article/2026/12/01/credit-card-interest-rate-cap-trump-warren-democrats/",
+    "https://thebayareabrief.com/articles/credit-card-interest-rate-cap-10-percent-trump-warren-sanders-hawley-bipartisan-2027-senate-banking-explainer",
+    "https://www.creditandcollectionnews.com/trumps-10-credit-card-rate-cap-a-political-promise-that-could-leave-millions-without-cards-and-rewards/",
+    "https://www.archyde.com/trump-sanders-warren-hawley-back-10-credit-card-rate-cap/",
+    "https://www.zerohedge.com/personal-finance/trump-and-warren-finally-agree-something-and-banks-are-scrambling",
+    "https://www.world-today-news.com/trump-and-sanders-press-for-10-credit-card-rate-cap-usa-today-reports/",
+    "https://qz.com/ge-aerospace-boeing-777x-engine-seal-fix-fails-testing-121426",
+    "https://www.bloomberg.com/news/articles/2026-12-14/ge-pivots-to-new-boeing-777x-engine-seal-fix-after-durability-test-failure",
+    "https://www.briefs.co/news/ge9x-mid-seal-fix-fails-validation-creating-another-headache/",
+    "https://aerocorner.com/news/ge9x-mid-seal-fix-fails-777-9-alternative-design/",
+    "https://thecompanychronicle.com/story/boeing-777x-ge9x-seal-fix-fails-december-14-2026",
+    "https://en.wikipedia.org/wiki/General_Electric_GE9X",
+    "https://mlq.ai/news/ge-drops-its-first-777x-engine-seal-fix-after-it-fails-durability-tests/",
+    "https://aviationnews.eu/news/2026/12/boeing-777x-faces-fresh-setback-after-ge9x-engine-seal-fix-fails-validation-tests/",
+    "https://www.techtimes.com/articles/332560/20261214/boeing-777x-engine-seal-fix-fails-testing-ge-switches-design-long-range-etops-tests-now-doubt.htm",
+    "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+    "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/",
+    "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/",
+    "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/",
+    "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-hits-2026-low-190000488.html",
+    "https://www.courthousenews.com/nvidia-hearings-rattle-wall-street-drive-stocks-lower/",
+    "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04",
+    "https://en.wikipedia.org/wiki/Securities_fraud",
+    "https://fool.com/investing/2026/12/12/could-nvidia-be-the-most-undervalued-stock-in-ai-right-now-and-ready-to-surge-in-2027",
+    "https://www.fiercebiotech.com/biotech/orukas-psoriasis-data-hailed-outright-win-over-skyrizi-spurring-big-blockbuster-forecasts",
+    "https://app.dealroom.co/news/feed/tiny-biotech-oruka-s-plaque-psoriasis-drug-outperforms-abbvie-s-17-6b-skyrizi-in-trial",
+    "https://www.biopharmadive.com/news/oruka-plaque-psoriasis-drug-study-results/818527/",
+    "https://www.tikr.com/blog/oruka-therapeutics-soars-12-as-psoriasis-drug-clears-skin-in-61-of-high-dose-patients-a-paradigm-shift",
+    "https://endpoints.news/oruka-surges-after-it-touts-yearly-data-for-skyrizi-challenger-pushes-up-phase-3-trial/",
+    "https://biztoc.com/x/67412b2add403851",
+    "https://briev.ai/story/oruka-therapeutics-once-yearly-psoriasis-injection-shows-strong-one-00e5cff3",
+    "https://wisevoter.com/world/2026/12/14/oruka-once-yearly-psoriasis-drug-orka-001",
+    "https://www.regionalmedianews.com/news/national/health/oruka-says-experimental-annual-psoriasis-treatment-clears-skin-in-mid-stage-study/",
+    "https://www.businesswire.com/news/home/20261125185870/en/Vertex-Announces-Extension-of-PDUFA-Target-Action-Date-by-up-to-Three-Months-as-FDA-Completes-Review-of-the-Biologics-License-Application-for-Povetacicept-in-IgA-Nephropathy",
+    "https://6ix.com/news/vertex-announces-extension-of-pdufa-target-action-date-by-up-to-three-months-as-fda-completes-review-of-the-biologics-license-application-for-povetacicept-in-iga-nephropathy",
+    "https://www.tipranks.com/news/the-fly/vertex-pharmaceuticals-announces-extended-pdufa-target-date-for-povetacicept-thefly-news",
+    "https://en.wikipedia.org/wiki/PDUFA_date",
+    "https://pharmacally.com/vertex-povetacicept-fda-review-extended-iga-nephropathy/",
+    "https://mlq.ai/news/fda-extends-vertexs-povetacicept-review-to-as-late-as-feb-28-2027/",
+    "https://investingnews.com/vertex-announces-extension-of-pdufa-target-action-date-by-up-to-three-months-as-fda-completes-review-of-the-biologics-license-application-for-povetacicept-in-iga-nephropathy/",
+    "https://www.archynewsy.com/fda-extends-vertex-povetacicept-review-to-february-28-2027/",
+    "https://www.fdaweb.com/fda-extends-review-of-vertexs-povetacicept-bla-by-3-months/",
+    "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026",
+    "https://economics.td.com/us-fomc-statement",
+    "https://kpmg.com/us/en/articles/2026/december-2026-fomc-meeting.html",
+    "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html",
+    "https://fedratecalc.com/fomc-meeting-schedule/december-2026/",
+    "https://journalarta.com/en/2026/12/10/fomc-december-2026-fed-rate-hike-dot-plot/",
+    "https://fedgazette.com/articles/fomc-statement-december-2026/",
+    "https://www.financecalendar.com/event/fomc-rate-decision-december-2026/",
+    "https://www.bydfi.com/market-intelligence/article/fed-december-2026-rate-hike-decision-2027-interest-rate-outlook-1-2460",
+    "https://stockanalysis.com/news/fda-approves-lilly-foundayo-pill-type-2-diabetes/",
+    "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+    "https://www.benzinga.com/news/health-care/26/12/64101422/eli-lilly-foundayo-pill-fda-approval-type-2-diabetes",
+    "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000043/q126lillysalesandearningsp.htm",
+    "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000081/lly-20260630.htm",
+    "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000108/lly-20260930.htm",
+    "https://cdn.clinicaltrials.gov/large-docs/18/NCT07417618/Prot_SAP_000.pdf",
+    "https://thebostonreport.com/2026/12/12/fda-approves-lilly-foundayo-type-2-diabetes",
+    "https://api.finexus.net/api/news/events/daccabc7-512e-45cd-ae6e-abc15936f57a/html",
+    "https://www.gurufocus.com/news/9254925/citi-raises-apple-aapl-price-target-to-400-reiterates-buy-rating",
+    "https://www.gurufocus.com/news/9254747/citi-raises-apple-price-target-to-400-on-iphone-outlook",
+    "https://macdailynews.com/2026/12/14/citi-raises-apple-price-target-to-400-citing-resilient-iphone-demand-and-2027-product-cycle/",
+    "https://www.roic.ai/news/citigroup-lifts-apple-price-target-to-400-sees-18-upside-12-14-2026",
+    "https://invezz.com/news/2026/12/14/why-citi-thinks-apple-stock-could-continue-its-dominance-in-2027/",
+    "https://www.streetinsider.com/Investing/Citi+lifts+Apple+stock+target,+says+it+is+%22poised+to+outperform+again%22/27469753.html",
+    "https://api.finexus.net/api/news/earnings/137020/html",
+    "https://wisevoter.com/world/us/2026/12/14/citigroup-raises-apple-price-target",
+    "https://price-target.com/2026/12/14/180727/",
+    "https://world-today-journal.com/citi-raises-apple-price-target-to-400-on-resilient-iphone-demand/",
+    "https://www.gurufocus.com/news/9255094/jefferies-downgrades-costco-cost-on-valuation-after-strong-2026-rally",
+    "https://www.gurufocus.com/news/9254853/cost-downgraded-by-jefferies-to-hold-price-target-set-at-1100",
+    "https://finance.yahoo.com/markets/stocks/articles/costco-still-great-just-not-155904863.html",
+    "https://ph.investing.com/news/stock-market-news/jefferies-downgrades-costco-stock-rating-to-hold-on-valuation-93CH-2751253",
+    "https://seekingalpha.com/news/4682161-jefferies-cools-on-costco-with-the-upside-seen-as-already-priced-in",
+    "https://finbold.com/analyst-updates-costco-stock-price-target-for-next-12-months/",
+    "https://www.marketbeat.com/instant-alerts/analyst-costco-wholesale-nasdaq-cost-cut-to-hold-at-jefferies-financial-group-2026-12-14/",
+    "https://www.thelincolnianonline.com/2026/12/14/costco-wholesale-nasdaqcost-cut-to-hold-at-jefferies-financial-group.html",
+    "https://thelincolnianonline.com/2026/12/14/costco-wholesale-nasdaqcost-given-new-1122-00-price-target-at-barclays.html",
+    "https://ca.investing.com/news/stock-market-news/abbvie-and-genmab-cancer-drug-cuts-risk-in-lymphoma-trial-93CH-5011769",
+    "https://www.investing.com/news/stock-market-news/abbvie-and-genmab-cancer-drug-cuts-risk-in-lymphoma-trial-93CH-5084658",
+    "https://ph.investing.com/news/stock-market-news/abbvie-and-genmab-cancer-drug-cuts-risk-in-lymphoma-trial-93CH-2751535",
+    "https://finance.yahoo.com/healthcare/articles/genmab-abbvie-experimental-therapy-cuts-083700268.html",
+    "https://ng.investing.com/news/stock-market-news/abbvie-and-genmab-cancer-drug-cuts-risk-in-lymphoma-trial-93CH-2859219",
+    "https://www.ad-hoc-news.de/boerse/news/corporate-news/abbvie-stock-epcoritamab-combination-cuts-lymphoma-progression-risk/70670790",
+    "https://www.ctol.digital/news/bristol-myers-milvexian-failure-genmab-abbvie-lymphoma-valuation/",
+    "https://www.foreignpolicyjournal.com/2026/12/14/epcoritamab-cuts-lymphoma-progression-risk-by-more-than-half-in-pivotal-phase-3-win-for-genmab-nasdaq-gmab-and-abbvie-nyse-abbv/",
+    "https://fourweekmba.com/ai-citi-41-of-muse-users-stay-a-week-3x-rival-ai-apps/",
+    "https://www.pymnts.com/news/artificial-intelligence/2026/metas-muse-could-become-27-billion-business-citi-says/",
+    "https://seekingalpha.com/news/4652008-metas-muse-retention-nearly-matches-chatgpt",
+    "https://cryptobriefing.com/citi-meta-muse-ai-app-retention/",
+    "https://www.tikr.com/blog/metas-muse-keeps-4-in-10-new-users-after-a-week-about-3x-rival-apps-per-citi-metas-ai-push-is-sticking?tlnk=yf-261214-mq2vm2m5&.tsrc=rss",
+    "https://www.benzinga.com/markets/equities/26/10/62296188/jim-cramer-calls-mark-zuckerbergs-meta-a-monster-long-as-muse-ai-retention-proves-almost-as-good-as-chatgpt",
+    "https://news.futunn.com/en/post/1006768963/morgan-stanley-meta-platforms-research-report-muse-retention-up-50",
+    "https://www.tipranks.com/news/the-fly/citi-reiterates-meta-as-top-pick-on-muse-expansion-thefly-news",
+    "https://finance.biggo.com/news/f86f6ec2-d025-41e6-bf29-8cce4dce6034",
+    "https://explainx.ai/blog/meta-muse-73-percent-day-1-retention-vs-chatgpt-41-percent-day-14-claimed-vs-verified-2026",
+    "https://www.morningstar.com/economy/december-cpi-report-expected-show-inflation-elevated-doubts-remain-about-data",
+    "https://www.jec.senate.gov/public/index.cfm/republicans/2026/1/consumer-price-index-inflation-holds-steady-ends-december-at-2-68-percent",
+    "https://www.viewstorys.com/2026/12/november-cpi-report-december-2026.html",
+    "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+    "https://inflationtheguide.com/news/us-cpi-december-2026-release/",
+    "https://inflationtheguide.com/news/us-cpi-december-2026/",
+    "https://www.weex.com/learn/articles/cpi-report-december-10-release-time-forecast-and-what-to-watch-after-the-fed-wtikokhrr3s094zr2s416ulf",
+    "https://dailyofusa.com/cpi-inflation-report-december-2026/",
+    "https://budget.house.gov/press-release/chairman-arrington-statement-on-december-cpi-report"
+   ]
+  }
+ },
+ "blend": {
+  "META": 1.244,
+  "LLY": 1.222,
+  "DIS": 1.217,
+  "REL.L": 1.12,
+  "REGN": 1.016,
+  "V": 1.006,
+  "RR.L": 0.907,
+  "MA": 0.709,
+  "ABNB": 0.702,
+  "CSCO": 0.44,
+  "IBM": 0.22,
+  "SGE.L": 0.203,
+  "AMZN": 0.186,
+  "ADP": 0.175,
+  "PG": 0.094,
+  "AMGN": 0.035,
+  "ABBV": 0.035,
+  "VRTX": 0.016,
+  "BRK-B": -0.026,
+  "LMT": -0.195,
+  "GE": -0.199,
+  "KO": -0.236,
+  "AAPL": -0.294,
+  "CMG": -0.49,
+  "UNP": -0.507,
+  "MSFT": -0.535,
+  "HD": -0.675,
+  "COST": -0.682,
+  "CVX": -0.761,
+  "COP": -0.98
+ },
+ "excluded": {
+  "NVDA": "volatility 79% too high for 5x",
+  "AVGO": "volatility 63% too high for 5x",
+  "AMD": "volatility 95% too high for 5x",
+  "ORCL": "volatility 70% too high for 5x",
+  "QCOM": "volatility 62% too high for 5x",
+  "NOW": "volatility 77% too high for 5x",
+  "AMAT": "volatility 79% too high for 5x",
+  "MU": "volatility 96% too high for 5x",
+  "PANW": "volatility 66% too high for 5x",
+  "ADI": "volatility 69% too high for 5x",
+  "LRCX": "volatility 83% too high for 5x",
+  "KLAC": "volatility 76% too high for 5x",
+  "ANET": "volatility 69% too high for 5x",
+  "CRWD": "volatility 68% too high for 5x",
+  "SHOP": "volatility 61% too high for 5x",
+  "LLOY.L": "price too low",
+  "VOD.L": "price too low",
+  "LGEN.L": "price too low",
+  "HLN.L": "price too low",
+  "ABF.L": "not liquid enough",
+  "BT-A.L": "price too low",
+  "ACN": "earnings on 2026-12-17 inside the holding window"
+ }
+}
