@@ -1,0 +1,47 @@
+# Daily five-stock picker configuration.
+# The Strategic agent may PROPOSE changes to this file; nothing changes without Ishaan's approval.
+
+models:
+  analyst: claude-opus-5-5
+  ceo: claude-opus-5-5
+  strategic: claude-opus-5-5
+  effort:
+    analyst: high
+    ceo: high
+    strategic: high
+  web_search_max_uses:
+    fundamentals: 8
+    technicals: 4
+    news: 15
+
+universe:
+  file: universe.csv
+  min_price_usd_equiv: 5          # skip penny stocks
+  min_avg_dollar_volume: 20000000 # 20-day average daily traded value, in local currency units
+  shortlist_size: 30              # names each analyst researches
+
+picks:
+  count: 5
+  horizon_days: 30
+  long_only: true
+
+ceo_weights:                      # how the CEO blends analyst scores (sum to 1)
+  fundamentals: 0.35
+  technicals: 0.35
+  news: 0.30
+
+risk:
+  leverage: 5
+  account_risk_per_pick: 0.02     # max loss on the whole account if a pick hits its stop
+  max_margin_per_pick: 0.20       # never put more than 20% of the account up as margin on one pick
+  atr_period: 14
+  stop_atr_multiple: 2.0
+  max_stop_pct: 0.08              # hard cap: stop never more than 8% below entry (40% of margin at 5x)
+  broker_closeout_margin: 0.50    # FCA retail: positions closed when margin falls to 50%
+  max_annualised_vol: 0.60        # volatility filter: skip names above 60% annualised
+  min_reward_risk: 1.5            # target must be at least 1.5x the stop distance
+  earnings_blackout_days: 30      # skip names with earnings inside the holding window
+
+delivery:
+  notion_enabled: true
+  write_markdown: true
