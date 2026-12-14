@@ -39,7 +39,7 @@ risk:
   max_stop_pct: 0.08              # hard cap: stop never more than 8% below entry (40% of margin at 5x)
   broker_closeout_margin: 0.50    # FCA retail: positions closed when margin falls to 50%
   max_annualised_vol: 0.60        # volatility filter: skip names above 60% annualised
-  min_reward_risk: 1.5            # target must be at least 1.5x the stop distance
+  min_reward_risk: 1.2            # target must be at least 1.2x the stop distance (lowered from 1.5 on 2026-12-14, Ishaan)
   earnings_blackout_days: 30      # skip names with earnings inside the holding window
 
 delivery:

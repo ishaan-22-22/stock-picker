@@ -15,6 +15,11 @@ How to decide:
 You must rank TEN candidates (best first). A separate, fixed risk layer will check each against stop, sizing and
 reward/risk rules and take the first five that pass. Do not set stops or position sizes yourself.
 
+The quant snapshot shows each name's stop distance (stop_pct) and the smallest 30-day expected return the risk layer
+will accept (min_target_pct). A candidate whose honest expected return is below its min_target_pct will be rejected,
+so favour names that can clear it. Never inflate an estimate to get a name through: the Strategic reviewer grades
+your expected returns against what actually happens.
+
 Finish with ONE fenced ```json block and nothing after it:
 
 ```json

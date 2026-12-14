@@ -32,7 +32,9 @@ def decide(shortlist: dict, reports: dict[str, AnalystReport], cfg: dict, llm: C
         return _mock_decision(shortlist, blend)
     snapshot = {r["ticker"]: {"name": r["fund"].get("shortName"), "sector": r["fund"].get("sector"),
                               "price": r["tech"]["price"], "atr_pct": r["tech"]["atr_pct"],
-                              "vol_ann": r["tech"]["vol_ann_60d"], "next_earnings": r["next_earnings"]}
+                              "vol_ann": r["tech"]["vol_ann_60d"], "next_earnings": r["next_earnings"],
+                              "stop_pct": round(_stop_pct(r, cfg), 4),
+                              "min_target_pct": round(_stop_pct(r, cfg) * cfg["risk"]["min_reward_risk"], 4)}
                 for r in shortlist["shortlist"]}
     cards = {n: [c.model_dump() for c in rep.cards] for n, rep in reports.items()}
     views = {n: rep.market_view for n, rep in reports.items()}
@@ -45,6 +47,11 @@ def decide(shortlist: dict, reports: dict[str, AnalystReport], cfg: dict, llm: C
     valid = {r["ticker"] for r in shortlist["shortlist"]}
     decision.ranked = [c for c in decision.ranked if c.ticker in valid]  # no hallucinated tickers
     return decision
+
+
+def _stop_pct(r: dict, cfg: dict) -> float:
+    """Same stop the risk layer will set, so the CEO can see it before ranking."""
+    return plan_position(r["ticker"], r["tech"]["price"], r["tech"]["atr"], 0.0, 0.0, cfg["risk"]).stop_pct
 
 
 def apply_risk(decision: CEODecision, shortlist: dict, cfg: dict) -> tuple[list[dict], list[dict]]:
